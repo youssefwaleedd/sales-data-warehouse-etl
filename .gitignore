@@ -1,0 +1,15 @@
+# Ignore data folders (don't upload raw or processed data)
+raw_data/
+processed_data/
+warehouse/
+reports/
+
+# Ignore logs and outputs
+etl_log.txt
+console_output.txt
+phone_warehouse.db
+phone_warehouse.db.backup
+
+# Ignore Python cache
+__pycache__/
+*.pyc
